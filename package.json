@@ -1,0 +1,59 @@
+{
+  "name": "dsh-session-colors",
+  "version": "0.1.0",
+  "title": "DSH-会话颜色",
+  "displayName": "DSH-会话颜色",
+  "description": "DSH-会话颜色：为会话标记「重要」（标题红色）或「抓紧推进」（标题绿色），让长会话列表一眼可辨。",
+  "license": "MIT",
+  "author": "guopeng19810729-droid",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guopeng19810729-droid/dsh-session-colors.git"
+  },
+  "homepage": "https://github.com/guopeng19810729-droid/dsh-session-colors#readme",
+  "bugs": {
+    "url": "https://github.com/guopeng19810729-droid/dsh-session-colors/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.3 <0.4.0-0"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "session",
+    "color"
+  ]
+}

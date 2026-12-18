@@ -1,0 +1,4 @@
+# Bundle layer: mount the host row under the same package name as the browser module.
+- insert:
+    - id: dsh-session-colors
+      name: dsh-session-colors
